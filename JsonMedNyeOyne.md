@@ -18,7 +18,7 @@ Datamaskiner må ha svært konkrete ting som input. Ellers så vil<br>
 de spytte ut skit (SISU-prinsippet).
 
 Men det betyr at om man setter seg ned og leser json<br>
-så må det som står det faktisk bety noe.
+så må det som står der faktisk bety noe.
 
 Ulempen er at man må lære json formatet. Verden er grusom<br>
 sånn sett. Man må kunne ting.
