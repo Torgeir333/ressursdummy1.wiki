@@ -19,7 +19,7 @@ brukere fra offentlige etater skal formidle <br>
 Dersom vi ikke forstår ordet "ressurs" godt nok, <br>
 kan vi antagelig ikke bygge en god webside.
 
-Her er en lenke til noen interne ressurser (!).
+Her er en lenke til noen [Interne ressurser](https://github.com/Torgeir333/ressursdummy1/wiki/InterneRessurser1) (!).
 
 
 
