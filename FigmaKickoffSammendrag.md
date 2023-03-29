@@ -46,7 +46,7 @@ NN1: Q: "Hva er en ressurs?"<br>
 NN2: A: "Vel... for meg er det først og fremst en json fil."
 
 Og hva er en json fil? Det er krøllparantes nøkkelord : verdiord sluttkrøllparantes. <br>
-Så enkelt. Så vanskelig (TL-DR). Slik ser dette objektet ut i sin enkleste form:
+Så enkelt. Så vanskelig ([TL-DR](https://github.com/Torgeir333/ressursdummy1/wiki/JsonMedNyeOyne)). Slik ser dette objektet ut i sin enkleste form:
 
 { nøkkel: verdi }
 
