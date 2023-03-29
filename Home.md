@@ -14,9 +14,12 @@ Problemet er at dersom et barn spurte meg, <br>
 
 Videre, vårt mål er å bygge en webside der noen <br>
 brukere fra offentlige etater skal formidle <br>
-"ressurser" på et eller annet vis. Dersom vi <br>
-ikke forstår ordet "ressurs" godt nok, <br>
+"ressurser" på et eller annet vis. 
+
+Dersom vi ikke forstår ordet "ressurs" godt nok, <br>
 kan vi antagelig ikke bygge en god webside.
+
+Her er en lenke til noen interne ressurser (!).
 
 
 
