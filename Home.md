@@ -21,6 +21,8 @@ kan vi antagelig ikke bygge en god webside.
 
 Her er en lenke til noen [Interne ressurser](https://github.com/Torgeir333/ressursdummy1/wiki/InterneRessurser1) (!).
 
+Her er en lenke til de faktiske Lenketjenester (kred: Remi, caveat emptor): [kaller...](https://www.altinn.no/api/metadata?$filter=ServiceType%20eq%20%27Link%27)
+
 
 
 
