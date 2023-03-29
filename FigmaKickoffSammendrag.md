@@ -75,7 +75,9 @@ Kan kan også nøste et objekt inni et annet objekt:
 
 Som man ser så vil ikke engang Wiki beskrive json/objekter pent.
 
-Her er Alexandra den Stores forslag til et ressursobjekt.
+Her er et forslag til et ressursobjekt (kred: Alexandra, fra Localhost repo):
+
+
 
 
 
