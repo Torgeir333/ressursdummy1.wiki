@@ -20,5 +20,6 @@ Her er en lenke til siden om ["resource registry" ](https://docs.altinn.studio/t
 Det finnes også en serie med "repo issues" og "epics",<br>
 som kan lenkes til her.
 
-The Tech Arch (i.e. Rune, vår [Herkules](https://en.wikipedia.org/wiki/Labours_of_Hercules#Fifth:_Augean_stables)): [definisjoner](https://github.com/Altinn/altinn-authentication/issues/200) per 15. februar 2023:
+The Tech Arch (i.e. Rune, vår [Herkules](https://en.wikipedia.org/wiki/Labours_of_Hercules#Fifth:_Augean_stables)): [definisjoner](https://github.com/Altinn/altinn-authentication/issues/200) per 15. februar 2023, <br>
+og utsikten til [målet](https://github.com/Altinn/altinn-resource-registry/issues/23)fra Olympen.
 
