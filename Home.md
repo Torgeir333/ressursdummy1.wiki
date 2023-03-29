@@ -2,20 +2,20 @@
 
 Så, hva er en "ressurs" og hva er ressurs-prosjektet?
 
-Det er ikke helt klart, i alle fall ikke for repo eier,
+Det er ikke helt klart, i alle fall ikke for repo eier, <br>
 så derav eksistensen av denne wikien.
 
-Så kan man gå videre til å diskutere ordet "eksistens",
-men hvorfor skulle man trenge definere alt mulig? Hva
-er problemet? 
+Hvorfor skulle man trenge definere alt mulig? <br>
+Skal man diskutere ordet "eksistens" lissom?<br>
+Hva er problemet?<br>
 
-Problemet er at dersom et barn spurte meg, 
+Problemet er at dersom et barn spurte meg, <br>
 "hva er en ressurs?", så kunne jeg ikke svare.
 
-Videre, vårt mål er å bygge en webside der noen
-brukere fra offentlige etater skal formidle 
-"ressurser" på et eller annet vis. Dersom vi 
-ikke forstår ordet "ressurs" godt nok,
+Videre, vårt mål er å bygge en webside der noen <br>
+brukere fra offentlige etater skal formidle <br>
+"ressurser" på et eller annet vis. Dersom vi <br>
+ikke forstår ordet "ressurs" godt nok, <br>
 kan vi antagelig ikke bygge en god webside.
 
 
