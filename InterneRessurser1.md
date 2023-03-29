@@ -20,5 +20,5 @@ Her er en lenke til siden om ["resource registry" ](https://docs.altinn.studio/t
 Det finnes også en serie med "repo issues" og "epics",<br>
 som kan lenkes til her.
 
-The Tech Arch (Rune): [definisjoner](https://github.com/Altinn/altinn-authentication/issues/200) per 15. februar 2023:
+The Tech Arch (i.e. Rune, vår Herkules): [definisjoner](https://github.com/Altinn/altinn-authentication/issues/200) per 15. februar 2023:
 
