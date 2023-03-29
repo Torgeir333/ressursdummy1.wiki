@@ -7,8 +7,11 @@ Spesielt [Kickoff](https://www.figma.com/file/rHsPcwfeg5W45yMUk7cT7o/Auth-Team-B
 der man faktisk satte seg ned og pratet <br>
 om hva disse ordene betyr: Ressurs, tjeneste etc...
 
-Det finnes en slags oppslagsbok som fungerer som  "dokumentasjon" <br>
-i Altinn2 og Altinn3. <br>
+
+<br>
+### ## Digdir ressurser på ressurser:
+Det finnes en slags oppslagsbok som fungerer som "dokumentasjon" <br>
+i Altinn2, og Altinn3. <br>
 Her er en lenke til siden om "resource registry": <br>
 
 Det finnes også en serie med "repo issues" og "epics",<br>
