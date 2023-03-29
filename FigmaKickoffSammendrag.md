@@ -42,7 +42,7 @@ Ordet ressurs blir ofte misbrukt i organisasjoner og privat sammenheng"
 
 Redaktørs anmerkning: Personlig så ble følgende dialog et gjennombrudd for meg:
 
-NN1: Q: "Hva er en ressurs?"
+NN1: Q: "Hva er en ressurs?"<br>
 NN2: A: "Vel... for meg er det først og fremst en json fil."
 
 Og hva er en json fil? Det er krøllparantes nøkkelord : verdiord sluttkrøllparantes. <br>
@@ -72,6 +72,8 @@ Kan kan også nøste et objekt inni et annet objekt:
   },<br>
   key3 : key3<br>
 }<br>
+
+Som man ser så vil ikke engang Wiki beskrive json/objekter pent.
 
 Her er Alexandra den Stores forslag til et ressursobjekt.
 
