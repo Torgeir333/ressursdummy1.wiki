@@ -11,7 +11,7 @@ om hva disse ordene betyr: Ressurs, tjeneste etc...
 ### Digdir ressurser på ressurser:
 Det finnes en slags oppslagsbok som fungerer som "dokumentasjon" <br>
 i Altinn2, og Altinn3. <br>
-Her er en lenke til siden om "resource registry": <br>
+Her er en lenke til [siden ](https://docs.altinn.studio/technology/solutions/altinn-platform/authorization/resourceregistry/) om "resource registry": <br>
 
 ### Repo ressurser på ressurs:
 Det finnes også en serie med "repo issues" og "epics",<br>
