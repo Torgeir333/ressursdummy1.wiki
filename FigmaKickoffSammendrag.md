@@ -73,7 +73,8 @@ Kan kan også nøste et objekt inni et annet objekt:
   key3 : key3<br>
 }<br>
 
-Som man ser så vil ikke engang Wiki beskrive json/objekter pent.
+Som man ser så vil ikke engang Wiki beskrive json/objekter pent.<br>
+Man kan se dem som en tabell, som vist [her](https://docs.altinn.studio/technology/solutions/altinn-platform/authorization/resourceregistry/).
 
 Her er et forslag til et ressursobjekt (kred: Alexandra, fra Localhost repo):
 
