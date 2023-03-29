@@ -6,13 +6,13 @@ som inneholder nyttig informasjon.
 Spesielt [Kickoff](https://www.figma.com/file/rHsPcwfeg5W45yMUk7cT7o/Auth-Team-B?node-id=2-737&t=kX33hhlfssJQYlfv-0) sesjonen er nyttig <br>
 der man faktisk satte seg ned og pratet <br>
 om hva disse ordene betyr: Ressurs, tjeneste etc...
-
-
 <br>
-### ## Digdir ressurser på ressurser:
+ 
+### Digdir ressurser på ressurser:
 Det finnes en slags oppslagsbok som fungerer som "dokumentasjon" <br>
 i Altinn2, og Altinn3. <br>
 Her er en lenke til siden om "resource registry": <br>
 
+### Repo ressurser på ressurs:
 Det finnes også en serie med "repo issues" og "epics",<br>
 som kan lenkes til her.
