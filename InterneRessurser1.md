@@ -3,7 +3,7 @@
 Sigurd og India har i sin UX prosess laget en del Figma sider <br>
 som inneholder nyttig informasjon. 
 
-Spesielt [Kickoff](https://www.figma.com/file/rHsPcwfeg5W45yMUk7cT7o/Auth-Team-B?node-id=2-737&t=kX33hhlfssJQYlfv-0)sesjonen er nyttig <br>
+Spesielt [Kickoff](https://www.figma.com/file/rHsPcwfeg5W45yMUk7cT7o/Auth-Team-B?node-id=2-737&t=kX33hhlfssJQYlfv-0) sesjonen er nyttig <br>
 der man faktisk satte seg ned og pratet <br>
 om hva disse ordene betyr: Ressurs, tjeneste etc...
 
