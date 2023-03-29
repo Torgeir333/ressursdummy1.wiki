@@ -11,7 +11,7 @@ Hvorfor skulle det at en json er en ressurs være en øyeåpner?
 Fordi en json er noe svært konkret. Mens et ord, som "ressurs"<br>
 faktisk ikke er noe konkret i hele tatt. Og verre,<br>
 ordet "ressurs" høres veldig konkret ut, så man kan <br>
-snakke om ressurser i mange, lange møter uten å kommunisere.<br>
+snakke om ressurser i mange, lange møter uten å [kommunisere](https://darren-broemmer.medium.com/debunking-the-infamous-only-two-hard-problems-in-computer-science-b412a31c00df).<br>
 
 Et json objekt kan også leses av datamaskiner. Det er kjernen.<br>
 Datamaskiner må ha svært konkrete ting som input. Ellers så vil<br>
