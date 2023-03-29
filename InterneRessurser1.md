@@ -21,5 +21,10 @@ Det finnes også en serie med "repo issues" og "epics",<br>
 som kan lenkes til her.
 
 The Tech Arch (i.e. Rune, vår [Herkules](https://en.wikipedia.org/wiki/Labours_of_Hercules#Fifth:_Augean_stables)): [definisjoner](https://github.com/Altinn/altinn-authentication/issues/200) per 15. februar 2023, <br>
-og utsikten til [målet](https://github.com/Altinn/altinn-resource-registry/issues/23)fra Olympen.
+og utsikten til [målet](https://github.com/Altinn/altinn-resource-registry/issues/23) fra Olympen.
+
+Dersom du, kjære leser, har kommet så langt inn i denne skogen, <br>
+så har du lagt merke til at hvert forsøk på definisjon av ett ord,<br>
+fører til at man introduserer minst 2 nye ord, som også mangler definisjon.<br>
+Dette er et [gammelt](https://en.wikipedia.org/wiki/Labours_of_Hercules#Second:_Lernaean_Hydra) problem.
 
