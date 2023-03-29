@@ -140,7 +140,9 @@ Her er et forslag til et ressursobjekt (kred: Alexandra, fra Localhost repo):
 	}
 }`
 
-
+<hr>
+Om du synes at dette ikke var så ille, så
+kan du ser på denne [her](https://www.altinn.no/api/metadata?$filter=ServiceType%20eq%20%27Link%27).
 
 
 
