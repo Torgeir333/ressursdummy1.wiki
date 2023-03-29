@@ -25,3 +25,15 @@ A: "Ressurs i denne sammenheng, et virtuelt objekt som det er ønskelig å knytt
 Q: Hva betyr ordet for brukerne/innbyggerne?
 
 A: "Stort sprik i hva en ressurs kan bety. For noen kan en ansatt og organisasjonens midler være ressurser, for andre kan det være naturressurser"
+
+<hr>
+
+Q: Hvilke alternative ord og uttrykk kan de ta i bruk?
+
+A: "Autorisasjonsressurs som et mer begrenset begrep?"
+
+<hr>
+
+### Kommentar: 
+"Problematisk - overload
+Ordet ressurs blir ofte misbrukt i organisasjoner og privat sammenheng"
