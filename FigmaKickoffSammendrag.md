@@ -1,4 +1,4 @@
-``## Sammendrag av viktige momenter fra Figma Kickoff
+## Sammendrag av viktige momenter fra Figma Kickoff
 
 Ordet/begrepet er "Ressurs":
 <hr>
