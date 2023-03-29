@@ -37,3 +37,45 @@ A: "Autorisasjonsressurs som et mer begrenset begrep?"
 ### Kommentar: 
 "Problematisk - overload
 Ordet ressurs blir ofte misbrukt i organisasjoner og privat sammenheng"
+
+<hr>
+
+Redaktørs anmerkning: Personlig så ble følgende dialog et gjennombrudd for meg:
+
+NN1: Q: "Hva er en ressurs?"
+NN2: A: "Vel... for meg er det først og fremst en json fil."
+
+Og hva er en json fil? Det er krøllparantes nøkkelord : verdiord sluttkrøllparantes. <br>
+Så enkelt. Så vanskelig. Slik ser dette objektet ut i sin enkleste form:
+
+{ nøkkel: verdi }
+
+Man kan også sette inn flere nøkkel:verdi par, skilt med komma (,) slik:
+
+{ key1 : value1, key2: value2 }
+
+Man kan også skrive json på flere linjer, slik:
+
+{<br>
+  key1 : value1,<br>
+  key2 : value2,<br>
+  key3 : value3<br>
+}<br>
+
+Kan kan også nøste et objekt inni et annet objekt:
+
+{ <br>
+  key1 : value1,<br>
+  key2 : {<br>
+    key21 : value21,<br>
+    key22 : value22<br>
+  },<br>
+  key3 : key3<br>
+}<br>
+
+Her er Alexandra den Stores forslag til et ressursobjekt.
+
+
+
+
+
