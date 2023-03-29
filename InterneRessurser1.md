@@ -8,7 +8,7 @@ der man faktisk satte seg ned og pratet <br>
 om hva disse ordene betyr: Ressurs, tjeneste etc... <br>
 
 Siden Figma i seg selv er en utilgjengelig ressurs, på flere måter,<br>
-så skal jeg her lage [et utdrag](https://github.com/Torgeir333/ressursdummy1/wiki/FigmaKickoffSammendrag) av av det jeg ser som det viktigste.<br>
+så skal jeg her lage [et utdrag](https://github.com/Torgeir333/ressursdummy1/wiki/FigmaKickoffSammendrag) av det jeg ser som det viktigste.<br>
 
  
 ### Digdir ressurser på ressurser:
