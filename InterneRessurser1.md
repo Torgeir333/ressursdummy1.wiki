@@ -17,6 +17,9 @@ i [Altinn2](https://altinn.github.io/docs/), og [Altinn3](https://docs.altinn.st
 Her er en lenke til siden om ["resource registry" ](https://docs.altinn.studio/technology/solutions/altinn-platform/authorization/resourceregistry/) <br>
 Her en om [RR som Docker Container](https://docs.altinn.studio/technology/architecture/components/application/construction/altinn-platform/authorization/resourceregistry/#api) som jeg snublet over etter å ha lest Sivs [issue78](https://github.com/orgs/Altinn/projects/75/views/1?pane=issue&itemId=18869655)
 
+Jeg ser også at Autorisasjon Frontend React app skal kjøres som [egen Docker container](https://docs.altinn.studio/technology/architecture/components/application/construction/altinn-platform/authorization/)<br>
+så hvorfor ikke Ressurs React app også? Det ville forenkle utvikling betydelig.
+
 ### Repo ressurser på ressurs:
 Det finnes også en serie med "repo issues" og "epics",<br>
 som kan lenkes til her.
