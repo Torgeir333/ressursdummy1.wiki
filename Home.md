@@ -10,7 +10,10 @@ Skal man diskutere ordet "eksistens" lissom?<br>
 Hva er problemet?<br>
 
 Problemet er at dersom et barn spurte meg, <br>
-"hva er en ressurs?", så kunne jeg ikke svare.
+"hva er en ressurs?", så kunne jeg ikke svare.<br>
+Når Siv holder Autentiserings-foredag (opptak 30.03.23)<br>
+så snakker hun om tjenester og ressurser<br>
+(men hva er forskjellen?)
 
 Videre, vårt mål er å bygge en webside der noen <br>
 brukere fra offentlige etater skal formidle <br>
