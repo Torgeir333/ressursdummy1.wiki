@@ -11,7 +11,8 @@ Hva er problemet?<br>
 
 Problemet er at dersom et barn spurte meg, <br>
 "hva er en ressurs?", så kunne jeg ikke svare.<br>
-Når Siv holder Autentiserings-foredag (opptak 30.03.23)<br>
+Når Siv holder Autorisasjon-foredag om Plan Juni 2025<br>
+(se opptak Teams kanal 30.03.23)<br>
 så snakker hun om tjenester og ressurser<br>
 (men hva er forskjellen?)
 
