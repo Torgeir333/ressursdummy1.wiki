@@ -46,13 +46,15 @@ Helt siden 70-tallet har det vært skrevet<br>
 om dokumentasjonsproblemet i forbindelse med produksjon av software.<br>
 
 En av mine personlige favoritter er Fred Brooks, en av lederne i utviklingen <br>
-av IBMs operativsystemer, og forfatter av "The Man-Month Myth", og uttrykket "the tar pit". <br>
-Han påpekte at selv i selveste IBM, i de største, dyreste, viktigste prosjektene,<br>
+av IBMs operativsystemer, og forfatter av "The Man-Month Myth",<br> 
+og uttrykket "the tar pit". <br>
+
+Brooks påpekte at selv i selveste IBM, i de største, dyreste, viktigste prosjektene,<br>
 så fikk men ikke folk til å skrive god dokumentasjon.<br>
 
 Brooks sin løsning var å vise selv hvordan man skulle skrive dokumentasjon,<br>
-å gå foran med sitt eksempel, å lede med eksempel.<br>
-Men, som vi vet 50 år senere, løsningen virket ikke.
+han ville gå foran med sitt eksempel, å lede med eksempel.<br>
+Men, som vi vet 50 år senere, løsningen virket ikke. Problemet var for vanskelig.
 
 I Retromøtet i dag var vi også innom at det finnes ulike kulturer for dokumentasjon<br>
 i ulike miljøer. Jeg har allerede nevnt Leikanger, som har åpenbart en annen kultur for<br> 
