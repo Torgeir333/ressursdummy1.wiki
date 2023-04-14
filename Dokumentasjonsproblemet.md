@@ -102,6 +102,26 @@ Besserwissere liker her å referere til Jon Kjetils Lov:<br>
 Det er bare to ting i informatikk som er vanskelig: I) Gi navn til ting,<br>
 II) Cache invalidation.
 
+Undertegnede vil her gjerne bidra med en annen lov:<br> 
+Det vanskeligste i dokumentasjon er å vite hva andre ikke vet,<br>
+spesielt dersom man selv ikke vet hva man vet.<br>
+
+Denne loven er i slekt med Donald Rumsfelds Kvadrantlov:
+1) You have the known knowns.
+2) You have the known unknowns.
+3) You have the unknown knowns.
+4) Last, and worst, you have your unknown unknowns.
+
+Dette siste var det Donald mente var problemet i Irak.
+
+"He is so far around the bend, <br>
+that he can't even see the bend from there..."
+
+Vi som har drevet med undervisning er akutt opptatt<br>
+av varianter av dette temaet. Det er kolossalt vanskelig<br>
+å forstå hva det er eleven ikke forstår. 
+
+
 
 
 
