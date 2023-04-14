@@ -106,8 +106,8 @@ Inspirert av av Runes kommentarer møtet,<br>
 om det vanskelige i å vite hva man skulle dokumentere,<br>
 så vil undertegnede her gjerne bidra med en annen lov:<br> 
 
-Det vanskeligste i dokumentasjon er å vite hva andre ikke vet,<br>
-spesielt dersom man selv ikke vet hva man vet.<br>
+**Det vanskeligste i dokumentasjon er å vite hva andre ikke vet,**<br>
+**spesielt dersom man selv ikke vet hva man vet.**<br>
 
 * Holens addendum: Jo mer du vet, jo vanskeligere blir oppgaven.
 
