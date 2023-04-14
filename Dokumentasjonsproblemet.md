@@ -25,18 +25,74 @@ Temaet om at Open Source ånden fordrer at folk bidrar til dokumentasjon<br>
 er også noe jeg har tatt opp på møter med Roberto.<br>
 På Digdir Dagar seminar i Bergen, ble det en ganske god<br>
 diskusjon om intern dokumentasjon, der spesielt folk fra Leikanger<br>
-var aktive. Vi diskuterte hva som burde dokumenteres, hvem som trengte<br>
-denne dokumentasjon etc etc, men også hvorfor DET IKKE BLIR GJORT.<br>
-Det finnes gode hensikter - greit - men det finnes også negative insentiver<br>
-- dis-insentiver, for å finne opp et nytt ord - som hindrer at folk bidrar.<br>
-I identifisere insentivene for å bidra, og dis-insentivene for å bidra, er<br>
-antagelig en viktig oppgave. 
+var aktive. 
+
+I open session diskuterte vi hva som burde dokumenteres, hvem som trengte<br>
+denne dokumentasjon etc etc, men også hvorfor DET IKKE BLIR GJORT.
+
+Det finnes gode hensikter, greit, men det finnes også negative insentiver,<br>
+dis-insentiver, for å finne opp et nytt ord, som hindrer at folk bidrar.<br>
+I identifisere insentivene for å bidra, men også dis-insentivene for (ikke) å bidra,<br>
+er antagelig en viktig oppgave. 
 
 Mangel på god dokumentasjon er også et gammelt, velkjent problem.<br> 
 Helt siden 70-tallet har det vært skrevet<br>
 om dokumentaszonsproblemet i forbindelse med produksjon av software.<br>
 En av mine personlige favoritter er Fred Brooks, en av lederne i utviklingen <br>
 av IBMs operativsystemer, og forfatter av "The Man-Month Myth". <br>
+Han påpekte at selv i selveste IBM, i de største, dyreste, viktigste prosjektene,<br>
+så fikk men ikke folk til å skrive dokumentasjon.<br>
+
+Brooks sin løsning var å vise selv hvordan man skulle skrive dokumentasjon,<br>
+å gå foran med sitt eksempel, å lede med eksempel.<br>
+Men, som vi vet 50 år senere, løsningen virket ikke.
+
+I Retromøtet i dag var vi også innom at det finnes ulike kulturer for dokumentasjon<br>
+i ulike miljøer. Jeg har allerede nevnt Leikanger, som har åpenbart en annen kultur for<br> 
+dokumentasjon enn Oslo-miljøet.
+
+I en annen dikotomi, et ord for Feinschmeckere, så ser vi forskjell på dokumentasjon i C# <br>
+i backend, der man faktisk kommenterer kode (litt), mens i Frontend-miljøer er koden kjemisk<br>
+renset for kommentarer. Faktisk er det en faux pas å skrive kommentarer i koden i Frontend-miljø.<br>
+Men hvorfor er det sånn? Kan det være feil bruk av ord, som dikotomi, Feinschmecker og faux pas?<br>
+Og/eller er det også sosiale mekanismer, uskrevne regler, og insentiv-strukturer?
+
+Da jeg utfordret utviklere fra Leikanger på kommentarer i kode, så steilet faktisk de også.<br>
+I den grad sindige sogninger bruker uttrykket "nei, vettu hva!", så gjorde de det.<br>
+Men hvorfor? Det er et velkjent problem at dersom man har kode et sted, og dokumentasjon <br>
+et annet sted, så vil disse to konstruktene drive fra hverandre. Endringer et sted blir <br>
+ikke oppdatert et annet sted. Den uunngåelige konklusjonen er null kommentarer. Man kan<br>
+matematisk bevise at dersom det er null dokumentasjon, så kan ikke dokumentasjon og kode <br>
+bli asynkron. Fra spøk til alvor, dokumentasjon er mye vanskeligere enn man skulle tro. 
+
+Det er på tide å bli litt mer konkret. Hva er dokumentasjon. Så nå skal jeg forsøke bruke Wikis <br>
+liste-funksjon.
+
+1. Ekstern dokumentasjon: dette er sånt som Altinn Docs, som våre eksterne kunder kan se, og <br>
+kanskje få lyst til å bruke våre tjenester. Sånn formulert er ekstern dokumentasjon et være eller
+ikke være for Altinn og Digdir. 
+
+2. Intern dokumentasjon: Dette spenner mye rart, fra 
+
+a) den mye omtalte Baksida, som ingen vet hva er,
+
+b) og uoversiktlige Slack kanaler fyllt opp av utflytende prat, med noen gullkorn,
+
+c) via GitHub repo type README sider, 
+
+d) issue tekster og epics tekster,
+
+e) Pull Request beskrivelser,
+
+f) ned til kommentarer innad i koden, der det står hva intensjonen med en blokk med kode, 
+
+g) helt ned til SELVE KODEN, som er formet slik at den er selvdokumenterende, 
+der variabler er gitt informative navn, i stedet for let X = 42;
+
+Besserwissere liker her å referere til Jon Kjetils Lov:<br>
+Det er bare to ting i informatikk som er vanskelig: I) Gi navn til ting,<br>
+II) Cache invalidation.
+
 
 
 
