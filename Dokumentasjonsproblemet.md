@@ -102,9 +102,14 @@ Besserwissere liker her å referere til Jon Kjetils Lov:<br>
 Det er bare to ting i informatikk som er vanskelig: I) Gi navn til ting,<br>
 II) Cache invalidation.
 
-Undertegnede vil her gjerne bidra med en annen lov:<br> 
+Inspirert av av Runes kommentarer møtet,<br> 
+om det vanskelige i å vite hva man skulle dokumentere,<br>
+så vil undertegnede her gjerne bidra med en annen lov:<br> 
+
 Det vanskeligste i dokumentasjon er å vite hva andre ikke vet,<br>
 spesielt dersom man selv ikke vet hva man vet.<br>
+
+* Holens addendum: Jo mer du vet, jo vanskeligere blir oppgaven.
 
 Denne loven er i slekt med Donald Rumsfelds Kvadrantlov:
 1) You have the known knowns.
