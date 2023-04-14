@@ -43,7 +43,8 @@ er antagelig en viktig oppgave.
 
 Mangel på god dokumentasjon er også et gammelt, velkjent problem.<br> 
 Helt siden 70-tallet har det vært skrevet<br>
-om dokumentaszonsproblemet i forbindelse med produksjon av software.<br>
+om dokumentasjonsproblemet i forbindelse med produksjon av software.<br>
+
 En av mine personlige favoritter er Fred Brooks, en av lederne i utviklingen <br>
 av IBMs operativsystemer, og forfatter av "The Man-Month Myth". <br>
 Han påpekte at selv i selveste IBM, i de største, dyreste, viktigste prosjektene,<br>
