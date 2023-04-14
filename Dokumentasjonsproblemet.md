@@ -23,12 +23,18 @@ ganske ofte, mens Rune lurer på "om noen faktisk leser".<br>
 
 Temaet om at Open Source ånden fordrer at folk bidrar til dokumentasjon<br>
 er også noe jeg har tatt opp på møter med Roberto.<br>
+Mitt beskjedne forslag, i Charge of the Light Brigade ånd,<br>
+var at ledelses-lagene burde hver uke sette av en time til <br>
+å lese dokumentasjon, og så fikse en liten feil eller to. <br>
+Ledere er jo ofte opptatte, så dette har de nok ikke tid til.
+
 På Digdir Dagar seminar i Bergen, ble det en ganske god<br>
 diskusjon om intern dokumentasjon, der spesielt folk fra Leikanger<br>
-var aktive. 
+var aktive. Leikangers eksterne dokumentasjon er også ganske god
 
-I open session diskuterte vi hva som burde dokumenteres, hvem som trengte<br>
-denne dokumentasjon etc etc, men også hvorfor DET IKKE BLIR GJORT.
+I open session diskuterte vi hva som burde dokumenteres, hvordan det skulle dokumenteres<br>
+hvem som trengte denne dokumentasjon (hvem er brukerne) etc etc,<br> 
+men også hvorfor DET IKKE BLIR GJORT.
 
 Det finnes gode hensikter, greit, men det finnes også negative insentiver,<br>
 dis-insentiver, for å finne opp et nytt ord, som hindrer at folk bidrar.<br>
