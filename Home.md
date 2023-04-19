@@ -5,7 +5,7 @@ Så, hva er en "ressurs" og hva er ressurs-prosjektet?
 Det er ikke helt klart, i alle fall ikke for repo eier, <br>
 så derav eksistensen av denne wikien.
 
-Her er et oppdatert svar fra Rune: [Ressurser](https://docs.altinn.studio/technology/solutions/altinn-studio/designer/resourcemanagement/)
+Her er et oppdatert svar fra Rune av 19.04.23: [Ressurser](https://docs.altinn.studio/technology/solutions/altinn-studio/designer/resourcemanagement/)
 
 ### Klargjøring av språk er essensen av utvikling, IMHO
 Hvorfor skulle man trenge definere alt mulig? <br>
