@@ -1,5 +1,7 @@
 ## # Velkommen til wiki i ressursdummy1 repo.
 
+Her er en lenke til noen [Interne ressurser](https://github.com/Torgeir333/ressursdummy1/wiki/InterneRessurser1) (!).
+
 Så, hva er en "ressurs" og hva er ressurs-prosjektet?
 
 Det er ikke helt klart, i alle fall ikke for repo eier, <br>
