@@ -22,14 +22,16 @@ så skal jeg her lage [et utdrag](https://github.com/Torgeir333/ressursdummy1/wi
 ### Digdir ressurser på ressurser:
 Det finnes en slags oppslagsbok som fungerer som "dokumentasjon" <br>
 i [Altinn2](https://altinn.github.io/docs/), og [Altinn3](https://docs.altinn.studio/nb/). <br>
-Her er en Altinn2 forklaring om hva [Lenketjenester](https://altinn.github.io/docs/tul/tjenestetyper/lenke/) er.<br><br>
+Her er en Altinn2 forklaring om hva [Lenketjenester](https://altinn.github.io/docs/tul/tjenestetyper/lenke/) er.<br>
 
-Her er en lenke til siden om ["resource registry" ](https://docs.altinn.studio/authorization/modules/resourceregistry/) <br>
-Her en om [RR som Docker Container](https://docs.altinn.studio/technology/architecture/components/application/construction/altinn-platform/authorization/resourceregistry/#api) som jeg snublet over etter å ha lest Sivs [issue78](https://github.com/orgs/Altinn/projects/75/views/1?pane=issue&itemId=18869655)
+Her er en lenke til siden om ["resource registry" ](https://docs.altinn.studio/authorization/modules/resourceregistry/). <br><br>
+
+Her (var) en lenke om [RR som Docker Container](https://docs.altinn.studio/technology/architecture/components/application/construction/altinn-platform/authorization/resourceregistry/#api) som jeg snublet over etter å ha lest Sivs [issue78](https://github.com/orgs/Altinn/projects/75/views/1?pane=issue&itemId=18869655)
 
 Jeg ser også at Autorisasjon Frontend React app skal kjøres som [egen Docker container](https://docs.altinn.studio/technology/architecture/components/application/construction/altinn-platform/authorization/)<br>
-så hvorfor ikke Ressurs React app også? Det ville forenkle utvikling betydelig. (Siste to avsnitt har brutte lenker på Docker<br>
+så hvorfor ikke Ressurs React app også? Det ville forenkle utvikling betydelig. (NB! Siste to avsnitt har brutte lenker på Docker<br>
 ettersom Altinn Docs er omorganisert, og jeg klarer ikke finne tilbake til informasjonen i nye Docs. Noe som sier noe.)<br>
+
 
 ### Repo ressurser på ressurs:
 Det finnes også en serie med "repo issues" og "epics",<br>
